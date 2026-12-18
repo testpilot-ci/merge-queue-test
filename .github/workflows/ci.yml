@@ -1,0 +1,11 @@
+name: ci
+on:
+  pull_request:
+  merge_group:
+jobs:
+  check:
+    runs-on: testpilot-w110mq
+    steps:
+      - uses: actions/checkout@v6
+      - name: test
+        run: ./test.sh
